@@ -1,0 +1,14 @@
+/* css/style.css */
+
+/* Garante o comportamento correto do container do carrossel puramente com classes css */
+#carousel-track {
+    display: flex;
+    will-change: transform;
+}
+
+/* Prevenção de estiramento ou distorção das imagens */
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

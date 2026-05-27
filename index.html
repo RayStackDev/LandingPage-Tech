@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Commerce Solutions | Modernização</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-300">
+
+    <header class="sticky top-0 z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="bg-blue-600 text-white p-2 rounded-lg font-bold text-xl tracking-wider">TCS</div>
+                <span class="font-extrabold text-xl bg-gradient-to-r from-blue-600 to-indigo-500 bg-clip-text text-transparent">Tech Commerce</span>
+            </div>
+
+            <nav class="hidden md:flex items-center gap-8 font-medium">
+                <a href="#inicio" class="hover:text-blue-600 transition-colors">Início</a>
+                <a href="#servicos" class="hover:text-blue-600 transition-colors">Serviços</a>
+                <a href="#produtos" class="hover:text-blue-600 transition-colors">Produtos</a>
+                <a href="#sobre" class="hover:text-blue-600 transition-colors">Sobre</a>
+            </nav>
+
+            <div class="hidden md:flex items-center gap-4">
+                <a href="#contato" class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2.5 rounded-full font-semibold shadow-md transition-all active:scale-95">
+                    Contato
+                </a>
+            </div>
+
+            <div class="flex items-center gap-2 md:hidden">
+                <button id="dark-toggle" class="p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-all text-lg" aria-label="Alternar tema escuro">
+                    <i class="fa-solid fa-moon dark:hidden"></i>
+                    <i class="fa-solid fa-sun hidden dark:block text-amber-400"></i>
+                <button id="menu-btn" class="p-2 text-slate-600 dark:text-slate-300 focus:outline-none" aria-label="Abrir menu de navegação">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-4 space-y-3 shadow-xl">
+            <a href="#inicio" class="block py-2 font-medium hover:text-blue-600">Início</a>
+            <a href="#servicos" class="block py-2 font-medium hover:text-blue-600">Serviços</a>
+            <a href="#produtos" class="block py-2 font-medium hover:text-blue-600">Produtos</a>
+            <a href="#sobre" class="block py-2 font-medium hover:text-blue-600">Sobre</a>
+            <a href="#contato" class="block text-center bg-blue-600 text-white py-2.5 rounded-lg font-semibold">Contato</a>
+        </div>
+    </header>
+
+    <section id="inicio" class="relative overflow-hidden min-h-[calc(100vh-5rem)] flex items-center bg-gradient-to-br from-slate-100 to-slate-200 dark:from-slate-900 dark:to-indigo-950/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid md:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="space-y-6 text-center md:text-left">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-blue-700 bg-blue-100 rounded-full dark:bg-blue-900/40 dark:text-blue-300">
+                    <span class="w-2 h-2 rounded-full bg-blue-600 animate-ping"></span> Portal Modernizado
+                </span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight">
+                    Tech Commerce <span class="text-blue-600">Solutions</span>
+                </h1>
+                <p class="text-lg text-slate-600 dark:text-slate-300 max-w-xl mx-auto md:mx-0">
+                    Sua infraestrutura tecnológica de ponta. Fornecemos soluções robustas em hardware gamer, corporativo e suporte técnico sob medida.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#produtos" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-8 py-4 rounded-xl shadow-lg transition-all text-center">
+                        Conheça nossos produtos
+                    </a>
+                </div>
+            </div>
+            <div class="relative flex justify-center">
+                <div class="w-full max-w-md h-80 lg:h-96 rounded-2xl overflow-hidden shadow-2xl border-4 border-white dark:border-slate-800">
+                    <img src="img/Setup-img-inicio.jfif" alt="Setup Gamer e Tech" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Nossos Especialistas, Seus <span class="text-blue-600">Serviços</span></h2>
+            <p class="text-slate-600 dark:text-slate-300">Soluções integradas criadas para maximizar sua performance computacional.</p>
+        </div>
+        
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-md border border-slate-100 dark:border-slate-700 hover:-translate-y-2 transition-all flex flex-col justify-between">
+                <div>
+                    <div class="w-14 h-14 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-xl flex items-center justify-center text-2xl mb-6"><i class="fa-solid fa-desktop"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Venda de Computadores</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Máquinas corporativas de alta performance configuradas sob medida.</p>
+                </div>
+            </div>
+            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-md border border-slate-100 dark:border-slate-700 hover:-translate-y-2 transition-all flex flex-col justify-between">
+                <div>
+                    <div class="w-14 h-14 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400 rounded-xl flex items-center justify-center text-2xl mb-6"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Assistência Técnica</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Manutenção preventiva, corretiva e reparo avançado de hardware.</p>
+                </div>
+            </div>
+            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-md border border-slate-100 dark:border-slate-700 hover:-translate-y-2 transition-all flex flex-col justify-between">
+                <div>
+                    <div class="w-14 h-14 bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 rounded-xl flex items-center justify-center text-2xl mb-6"><i class="fa-solid fa-gamepad"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Equipamentos Gamer</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Montagem personalizada de workstations e PCs gamer entusiastas.</p>
+                </div>
+            </div>
+            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-md border border-slate-100 dark:border-slate-700 hover:-translate-y-2 transition-all flex flex-col justify-between">
+                <div>
+                    <div class="w-14 h-14 bg-amber-100 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400 rounded-xl flex items-center justify-center text-2xl mb-6"><i class="fa-solid fa-network-wired"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Infraestrutura de TI</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Desenvolvimento, suporte e cabeamento de redes estruturadas de alta velocidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="produtos" class="py-24 bg-slate-100 dark:bg-slate-950/60 transition-colors overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center mb-12">
+                <div>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Produtos em <span class="text-blue-600">Destaque</span></h2>
+                    <p class="text-slate-600 dark:text-slate-400 mt-1">Nossa curadoria oficial de hardware selecionado.</p>
+                </div>
+                <div class="flex gap-2">
+                    <button id="prev-slide" class="w-12 h-12 rounded-full border border-slate-300 dark:border-slate-700 flex items-center justify-center bg-white dark:bg-slate-800 hover:bg-blue-600 hover:text-white transition-all shadow-sm active:scale-90" aria-label="Slide anterior">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button id="next-slide" class="w-12 h-12 rounded-full border border-slate-300 dark:border-slate-700 flex items-center justify-center bg-white dark:bg-slate-800 hover:bg-blue-600 hover:text-white transition-all shadow-sm active:scale-90" aria-label="Próximo slide">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="carousel-container overflow-hidden w-full">
+                <div id="carousel-track" class="flex gap-6 transition-transform duration-500 ease-out">
+                    
+                    <div class="carousel-item flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                        <div class="h-48 overflow-hidden bg-slate-200">
+                            <img src="img/NotebookPro-img.jfif" alt="Notebook Ultra Slim" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <h3 class="font-bold text-lg line-clamp-1">Notebook Pro Ultra Slim</h3>
+                            <p class="text-2xl font-black text-blue-600 dark:text-blue-400">R$ 5.499,00</p>
+                            <button class="w-full bg-slate-900 dark:bg-slate-700 hover:bg-blue-600 dark:hover:bg-blue-600 text-white font-bold py-3 rounded-xl transition-all">Comprar</button>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                        <div class="h-48 overflow-hidden bg-slate-200">
+                            <img src="img/TecladoMecanico - img.jfif" alt="Teclado Mecânico RGB" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <h3 class="font-bold text-lg line-clamp-1">Teclado Mecânico Custom</h3>
+                            <p class="text-2xl font-black text-blue-600 dark:text-blue-400">R$ 420,00</p>
+                            <button class="w-full bg-slate-900 dark:bg-slate-700 hover:bg-blue-600 dark:hover:bg-blue-600 text-white font-bold py-3 rounded-xl transition-all">Comprar</button>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                        <div class="h-48 overflow-hidden bg-slate-200">
+                            <img src="img/monitor34 - img.jfif" alt="Monitor Gamer Curvo" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <h3 class="font-bold text-lg line-clamp-1">Monitor Curved 34' 165Hz</h3>
+                            <p class="text-2xl font-black text-blue-600 dark:text-blue-400">R$ 2.899,00</p>
+                            <button class="w-full bg-slate-900 dark:bg-slate-700 hover:bg-blue-600 dark:hover:bg-blue-600 text-white font-bold py-3 rounded-xl transition-all">Comprar</button>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                        <div class="h-48 overflow-hidden bg-slate-200">
+                            <img src="img/MouseGamer - img.jfif" alt="Mouse Gamer Wireless" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <h3 class="font-bold text-lg line-clamp-1">Mouse Pro Wireless 25k</h3>
+                            <p class="text-2xl font-black text-blue-600 dark:text-blue-400">R$ 510,00</p>
+                            <button class="w-full bg-slate-900 dark:bg-slate-700 hover:bg-blue-600 dark:hover:bg-blue-600 text-white font-bold py-3 rounded-xl transition-all">Comprar</button>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                        <div class="h-48 overflow-hidden bg-slate-200">
+                            <img src="img/PCGamer - img.jfif" alt="PC Gamer RT X" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <h3 class="font-bold text-lg line-clamp-1">PC Gamer TCS Vanguard</h3>
+                            <p class="text-2xl font-black text-blue-600 dark:text-blue-400">R$ 7.890,00</p>
+                            <button class="w-full bg-slate-900 dark:bg-slate-700 hover:bg-blue-600 dark:hover:bg-blue-600 text-white font-bold py-3 rounded-xl transition-all">Comprar</button>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                        <div class="h-48 overflow-hidden bg-slate-200">
+                            <img src="img/HeadsetPro - img.jfif" alt="Headset Gamer Wireless" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <h3 class="font-bold text-lg line-clamp-1">Headset TCS Audio Pro</h3>
+                            <p class="text-2xl font-black text-blue-600 dark:text-blue-400">R$ 890,00</p>
+                            <button class="w-full bg-slate-900 dark:bg-slate-700 hover:bg-blue-600 dark:hover:bg-blue-600 text-white font-bold py-3 rounded-xl transition-all">Comprar</button>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                        <div class="h-48 overflow-hidden bg-slate-200">
+                            <img src="img/GabineteGamer - img.jfif" alt="Gabinete Aquario" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <h3 class="font-bold text-lg line-clamp-1">Gabinete TCS Prism RGB</h3>
+                            <p class="text-2xl font-black text-blue-600 dark:text-blue-400">R$ 650,00</p>
+                            <button class="w-full bg-slate-900 dark:bg-slate-700 hover:bg-blue-600 dark:hover:bg-blue-600 text-white font-bold py-3 rounded-xl transition-all">Comprar</button>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                        <div class="h-48 overflow-hidden bg-slate-200">
+                            <img src="img/CadeiraErgonomica - img.jfif" alt="Cadeira Ergonomica" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <h3 class="font-bold text-lg line-clamp-1">Cadeira Ergonomica Pro</h3>
+                            <p class="text-2xl font-black text-blue-600 dark:text-blue-400">R$ 1.450,00</p>
+                            <button class="w-full bg-slate-900 dark:bg-slate-700 hover:bg-blue-600 dark:hover:bg-blue-600 text-white font-bold py-3 rounded-xl transition-all">Comprar</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Compromisso com a <span class="text-blue-600">Excelência</span></h2>
+                <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                    A Tech Commerce Solutions nasceu para redefinir o mercado de infraestrutura corporativa e residencial, unindo e-commerce moderno com suporte de alta fidelidade técnica.
+                </p>
+            </div>
+
+            <div class="grid gap-4 sm:grid-cols-3 lg:grid-cols-1">
+                <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm flex gap-4">
+                    <div class="text-blue-600 text-xl flex-shrink-0"><i class="fa-solid fa-bullseye"></i></div>
+                    <div>
+                        <h3 class="font-bold">Missão</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm">Prover soluções robustas de hardware maximizando a produtividade de nossos clientes.</p>
+                    </div>
+                </div>
+                <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm flex gap-4">
+                    <div class="text-indigo-600 text-xl flex-shrink-0"><i class="fa-solid fa-eye"></i></div>
+                    <div>
+                        <h3 class="font-bold">Visão</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm">Ser referência nacional em integração de redes e fornecimento técnico especializado.</p>
+                    </div>
+                </div>
+                <div class="bg-white dark:bg-slate-800 p-5 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm flex gap-4">
+                    <div class="text-amber-500 text-xl flex-shrink-0"><i class="fa-solid fa-handshake"></i></div>
+                    <div>
+                        <h3 class="font-bold">Valores</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm">Transparência técnica, compromisso ético e agilidade operacional contínua.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato" class="bg-slate-950 text-slate-400 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid sm:grid-cols-2 md:grid-cols-4 gap-12">
+            <div class="space-y-4">
+                <div class="flex items-center gap-2 text-white">
+                    <div class="bg-blue-600 p-2 rounded-lg font-bold text-sm">TCS</div>
+                    <span class="font-bold tracking-wider">Tech Commerce</span>
+                </div>
+                <p class="text-xs">Soluções estáveis integradas via APIs modernas e arquitetura responsiva completa.</p>
+            </div>
+            <div class="space-y-4">
+                <h4 class="text-white font-semibold text-sm uppercase tracking-wider">Contacto</h4>
+                <p class="text-sm"><i class="fa-solid fa-location-dot mr-2 text-blue-500"></i> Manaus - AM, Brasil</p>
+                <p class="text-sm"><i class="fa-solid fa-envelope mr-2 text-blue-500"></i> suporte@techcommerce.com</p>
+            </div>
+            <div class="space-y-4">
+                <h4 class="text-white font-semibold text-sm uppercase tracking-wider">Desenvolvedor</h4>
+                <p class="text-sm text-slate-300 font-medium">RayStackDev</p>
+                <p class="text-xs text-slate-500">Desenvolvimento de Sistemas Web e Arquiteturas Front End de Performance.</p>
+            </div>
+            <div class="space-y-4">
+                <h4 class="text-white font-semibold text-sm uppercase tracking-wider">Siga-me</h4>
+                <div class="flex gap-3">
+                    <a href="https://www.linkedin.com/in/raymondlugo/" target="_blank" rel="noopener" class="w-10 h-10 rounded-xl bg-slate-900 hover:bg-blue-600 text-white flex items-center justify-center transition-colors shadow-md" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://www.instagram.com/raymondl_25.1/" target="_blank" rel="noopener" class="w-10 h-10 rounded-xl bg-slate-900 hover:bg-pink-600 text-white flex items-center justify-center transition-colors shadow-md" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://github.com/RayStackDev" target="_blank" rel="noopener" class="w-10 h-10 rounded-xl bg-slate-900 hover:bg-slate-700 text-white flex items-center justify-center transition-colors shadow-md" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-slate-900 text-center py-6 text-xs text-slate-500 max-w-7xl mx-auto px-4">
+            &copy; 2026 Tech Commerce Solutions. Todos os direitos reservados a <span class="text-blue-500 font-semibold">RayStackDev</span>.
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
